@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ResearchMate AI local files
+.env
+.venv/
+__pycache__/
+*.py[cod]
+data/
